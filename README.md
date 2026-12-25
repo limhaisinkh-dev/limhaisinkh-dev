@@ -1,5 +1,5 @@
-## Hi Love👋
-
+## Hi Love👋 
+## This is my first day learn how to use Githup with my  Digital literacy lecturer at CADT 
 <!--
 **limhaisinkh-dev/limhaisinkh-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
